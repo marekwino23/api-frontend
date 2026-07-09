@@ -1,0 +1,42 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+  margin: 0;
+  padding: 40px;
+}
+
+.container {
+  max-width: 600px;
+  margin: auto;
+  box-shadow: #bbb3b3 2px 2px 10px;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+button {
+  padding: 10px 15px;
+  cursor: pointer;
+  width: 100%;
+  background-color: chocolate;
+  color:white;
+  border: none;
+  margin-bottom: 15px;
+}
+
+h1{
+  text-align: center;
+}
+
+#summary {
+  margin: 10px 0;
+  font-weight: bold;
+}
+
+.pass {
+  color: green;
+}
+
+.fail {
+  color: red;
+}
